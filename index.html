@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>U Hari Haran | Portfolio</title>
+        <meta name="description" content="Portfolio of U Hari Haran: RHCSA-certified CS undergrad building secure cloud systems, agentic AI workflows and IoT prototypes.">
+        <meta name="theme-color" content="#0f172a">
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/responsive.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container header__inner">
+                <a href="#home" class="logo">UHH</a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li><a href="#about" class="nav__link">About</a></li>
+                        <li><a href="#skills" class="nav__link">Skills</a></li>
+                        <li><a href="#projects" class="nav__link">Projects</a></li>
+                        <li><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section id="home" class="section hero">
+                <div class="container hero__inner">
+                    <div class="hero__content">
+                    <h1>Hi, I'm U Hari Haran</h1>
+                    <p class="hero__tagline">RHCSA-certified engineer, cybersecurity enthusiast, and CS undergrad building secure cloud systems, agentic AI workflows, web development and IoT prototypes.</p>
+                    <a href="#projects" class="btn btn--primary">View My Work</a>
+                    <a href="assets/resume.pdf" class="btn btn--outline" target="_blank" rel="noopener">View Resume</a>
+                    </div>
+                    <img src="assets/images/profile.jpg" alt="Portrait of U Hari Haran" class="hero__photo">
+                </div>
+            </section>
+
+            <section id="about" class="section about">
+                <div class="container">
+                    <h2 class="section__title">About Me</h2>
+                    <p>I’m a Computer Science student at Sathyabama (Class of 2028) focused on <strong>Software Development Engineering (SDE)</strong>, spending much of my time writing clean code and sharpening my DSA skills in C++ and Java on LeetCode—even authoring original hard-difficulty problems.</p>
+                    <p>Alongside software engineering, I’m an <strong>RHCSA-certified Linux engineer</strong> and <strong>cybersecurity enthusiast</strong> interested in Cloud Architecture and Security/GRC. I enjoy developing local multi-agent AI workflows, or wiring up ESP32 prototypes. Outside of coding, you’ll find me competing in hackathons and CTFs, organizing campus tech events like <em>TECH MANIA</em>, and running cybersecurity awareness sessions for school students.</p>
+                </div>
+            </section>
+
+            <section id="skills" class="section">
+                <div class="container">
+                    <h2 class="section__title">Skills</h2>
+                    <ul class="skills__list">
+                        <li class="skills__item"><strong>Languages & DSA:</strong> C++, Java, Python, SQL, Data Structures & Algorithms</li>
+                        <li class="skills__item"><strong>Cybersecurity & Systems:</strong> Red Hat Enterprise Linux (RHEL 10 / RHCSA), Kali Linux, System Administration, Cloud Security & GRC</li>
+                        <li class="skills__item"><strong>Cloud & Platforms:</strong> Cloud Architecture, ServiceNow (CSA/CAD Track), Supabase, Git & GitHub</li>
+                        <li class="skills__item"><strong>AI & Automation:</strong> LangGraph, LangChain, Ollama (Local LLMs), Pydantic v2, Streamlit</li>
+                        <li class="skills__item"><strong>IoT & WebAR:</strong> ESP32, Arduino UNO, Sensors & Relay Logic, MindAR, Three.js, A-Frame</li>
+                    </ul>
+                </div>  
+            </section>
+
+            <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section__title">Projects</h2>
+                <div class="projects__grid">
+
+                    <article class="card">
+                        <h3 class="card__title">AcademicSync</h3>
+                        <p class="card__meta">Autonomous Multi-Agent Study Planner · Nov 2026</p>
+                        <p class="card__text">Local-first autonomous study planner that orchestrates multiple AI agents to dynamically schedule and adapt coursework directly to Google Calendar without relying on paid cloud LLM APIs.</p>
+                        <ul class="tags">
+                        <li>Python 3.12</li>
+                        <li>LangGraph</li>
+                        <li>LangChain</li>
+                        <li>Ollama (llama3.1:8b)</li>
+                        <li>Pydantic v2</li>
+                        <li>Streamlit</li>
+                        </ul>
+                        <a href="https://github.com/HermesRoe/AcademicSync" class="card__link">GitHub</a>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">AR Smart Notice Board</h3>
+                        <p class="card__meta">Serverless WebAR Prototype · Oct 2026</p>
+                        <p class="card__text">Browser-based augmented reality notice board featuring a custom "Scan and Detach" Pocket Mode so students can keep viewing pinned campus announcements away from the physical marker.</p>
+                        <ul class="tags">
+                        <li>MindAR</li>
+                        <li>Three.js</li>
+                        <li>A-Frame</li>
+                        <li>Supabase</li>
+                        </ul>
+                        <a href="https://github.com/HermesRoe/webar-board" class="card__link">GitHub</a>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">ZenBand</h3>
+                        <p class="card__meta">IoT Wearable Fall-Detection System · Apr 2026</p>
+                        <p class="card__text">Compact wearable hardware prototype that monitors real-time motion data to detect sudden falls and dispatches instant real-time alerts via a Telegram bot chat.</p>
+                        <ul class="tags">
+                        <li>ESP32</li>
+                        <li>MPU6050</li>
+                        <li>TP4056</li>
+                        <li>Telegram Alerts</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Logic-Controlled Smart Irrigation System</h3>
+                        <p class="card__meta">IEEE ICSES 2026 · DOI: 10.1109/ICSES66558.2026.11478942</p>
+                        <p class="card__text">Published in <em>2026 IEEE ICSES</em> (Chennai; added to IEEE Xplore Apr 2026) with Hanshika Singh, Harini S, Hari Haran U, Harini Senthilkumar, Harini LR, and Megalan Leo L. Uses soil moisture, pH, and rainfall sensing with truth-table/logic-gate decision making to drive a 5 V water pump via relay and status LEDs.</p>
+                        <ul class="tags">
+                        <li>Arduino UNO</li>
+                        <li>Logic Gates &amp; Truth Tables</li>
+                        <li>Soil Moisture, pH &amp; Rain Sensors</li>
+                        <li>5V Pump &amp; Relay</li>
+                        </ul>
+                        <a href="https://doi.org/10.1109/ICSES66558.2026.11478942" class="card__link">IEEE DOI</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section__title">Contact</h2>
+                <p class="contact__text">Open to internships, collaborations, and tech discussions. Reach out anytime.</p>
+                <ul class="contact__links">
+                    <li><a href="mailto:uhari423@gmail.com" class="btn">Email Me</a></li>
+                    <li><a href="https://github.com/HermesRoe" class="btn btn--outline" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/uhariharan1704" class="btn btn--outline" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 U Hari Haran. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    </body>
+</html>

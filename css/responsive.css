@@ -1,0 +1,27 @@
+/* Tablets and below */
+@media (max-width: 768px) {
+  .section { padding-block: var(--space-lg); }
+  .section__title { margin-bottom: var(--space-md); }
+  .hero { min-height: 60vh; }
+  .card { padding: var(--space-md); }
+  .hero__inner {
+  flex-direction: column-reverse;
+  text-align: center;
+}
+.hero__photo {
+  width: 180px;
+  height: 225px;
+}
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  .header__inner {
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+  }
+  .nav__list { gap: var(--space-md); }
+  .nav__link { font-size: 0.9rem; }
+  .btn { padding: 0.6rem 1.2rem; }
+  .skills__item { padding: var(--space-md); }
+}
